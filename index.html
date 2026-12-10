@@ -132,6 +132,25 @@
   footer{padding:30px 0 46px;text-align:center;color:#6b7299;font-size:13px;}
   footer b{color:var(--navy);}
 
+
+  /* narrow-screen hardening */
+  html,body{overflow-x:hidden;}
+  h1,h2,h3,p,span,li,b,a{overflow-wrap:anywhere;}
+  .kicker{max-width:calc(100% - 6px);flex-wrap:wrap;justify-content:center;row-gap:4px;text-align:center;}
+  .hero-cta{width:100%;}
+  .btn{max-width:100%;justify-content:center;}
+  .tel-card{max-width:100%;flex-wrap:wrap;}
+  .tel-card a{font-size:clamp(20px,6.4vw,26px);word-break:break-all;}
+  @media (max-width:620px){
+    .hero h1 .grad{display:block;}
+  }
+  @media (max-width:420px){
+    .hero h1{font-size:clamp(26px,8.4vw,34px);}
+    .hero p.sub{font-size:14px;}
+    .sec-head h2{font-size:clamp(21px,6vw,26px);}
+    .pain ul{gap:10px 14px;}
+    .qr-box img{width:150px;height:150px;}
+  }
   /* reveal */
   .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;}
   .rv.in{opacity:1;transform:none;}
